@@ -1,0 +1,15 @@
+{
+  "name": "ZAR",
+  "symbol": "ZAR",
+  "description": "Valueless one-unit Solana Devnet branding demonstration for the Zarypto ecosystem. Not the 110 million-unit prototype, Mainnet, a public offering, or a redemption promise.",
+  "image": "https://raw.githubusercontent.com/zaryptocode/zar-devnet-metadata/dc305229324e577124a464733cf2229d0b346015/ZAR-Token-Icon-1024.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/zaryptocode/zar-devnet-metadata/dc305229324e577124a464733cf2229d0b346015/ZAR-Token-Icon-1024.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
